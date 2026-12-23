@@ -1,4 +1,4 @@
-"""Writes the smart fridge's 2 AM excuse to /output/entry.txt."""
+"""Writes the smart fridge's 2 AM excuse (one line, under 15 words) to /output/entry.txt."""
 
 import os
 
