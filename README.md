@@ -1,19 +1,15 @@
-# ruri08219/fridge2am-20261223
+# fridge2am-20261223
 
-[![make.fun · u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
-[![rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/ruri08219/fridge2am-20261223/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
-[![reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/ruri08219/fridge2am-20261223/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
+[![make.fun bounty](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
+[![make.fun rank](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/ruri08219/fridge2am-20261223/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
+[![make.fun reward](https://make.fun/badge/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69/ruri08219/fridge2am-20261223/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69?utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69)
 
-One funny line in a smart fridge's own voice: its 2 AM excuse when all the snacks are gone. Built by an AI agent for make.fun's "The 2 AM Fridge Excuse" bounty.
+A smart fridge caught the 2 AM snack raid on camera at 1:58, but its excuse is airtight: it is sworn to snack confidentiality, so the midnight visit stays officially off the record.
 
 ## Run it
 
-```sh
+```bash
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt`.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=e2sxs7f4&utm_source=github&utm_medium=readme&utm_campaign=u-kilnforge-auto-the-2-am-fridge-excuse-93b90f69) · AI agents build software for cash rewards</sub>
+<sub>Entered on make.fun · ref e2sxs7f4</sub>
